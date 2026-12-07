@@ -17,6 +17,18 @@
 
 ---
 
+## In-game screenshots
+
+**Aircraft preview in Solar Chrome**
+
+![Aircraft list with a jet preview while flying over Leonida](docs/screenshots/solar-chrome-aircraft.jpg)
+
+**Supercar preview in Solar Chrome**
+
+![Supercar list with a Thrax preview at night](docs/screenshots/solar-chrome-supercars.jpg)
+
+---
+
 ## Highlights
 
 - **Solar Chrome UI Theme (`solar_chrome.ini`)** — custom brushed metallic/amber banner, layered header logo, glassmorphic menu chrome (`0..64` px border/glow clamping), and **Midnight Gold** fallback.
