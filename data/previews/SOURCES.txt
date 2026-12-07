@@ -1,0 +1,458 @@
+Place 16:9 JPG or PNG thumbnails in previews/vehicles and previews/peds using the model name, or in previews/weapons and previews/wardrobe using the 8-digit item hash.
+
+Reference thumbnails from GTABase. Grand Theft Auto VI imagery is credited to Rockstar Games and the linked source.
+
+vehicles/banshee.jpg | https://www.gtabase.com/gta-6/vehicles/banshee | https://www.gtabase.com/images/gta-6/vehicles/sports/bravado-banshee.jpg
+vehicles/dominator.jpg | https://www.gtabase.com/gta-6/vehicles/dominator | https://www.gtabase.com/images/gta-6/vehicles/muscle/vapid-dominator.jpg
+vehicles/furia.jpg | https://www.gtabase.com/gta-6/vehicles/furia | https://www.gtabase.com/images/gta-6/vehicles/super/furia.jpg
+vehicles/jugular.jpg | https://www.gtabase.com/gta-6/vehicles/jugular | https://www.gtabase.com/images/gta-6/vehicles/sedans/jugular.jpg
+vehicles/mule.jpg | https://www.gtabase.com/gta-6/vehicles/mule | https://www.gtabase.com/images/gta-6/vehicles/commercial/maibatsu-mule.jpg
+vehicles/primo.jpg | https://www.gtabase.com/gta-6/vehicles/primo | https://www.gtabase.com/images/gta-6/vehicles/sedans/albany-primo.jpg
+vehicles/sanchez.jpg | https://www.gtabase.com/gta-6/vehicles/sanchez | https://www.gtabase.com/images/gta-6/vehicles/motorcycles/maibatsu-sanchez.jpg
+vehicles/supervolito.jpg | https://www.gtabase.com/gta-6/vehicles/supervolito | https://www.gtabase.com/images/gta-6/vehicles/helicopters/buckingham-supervolito.jpg
+vehicles/zorrusso.jpg | https://www.gtabase.com/gta-6/vehicles/zorrusso | https://www.gtabase.com/images/gta-6/vehicles/super/zorrusso.jpg
+weapons/0208AC5F.jpg | https://www.gtabase.com/gta-6/weapons/golf-club | https://www.gtabase.com/images/gta-6/weapons/golf-club.jpg
+weapons/13A8DC79.jpg | https://www.gtabase.com/gta-6/weapons/bolt-action-sniper | https://www.gtabase.com/images/gta-6/weapons/fortune-son-laird-350.jpg
+weapons/185AE7B8.jpg | https://www.gtabase.com/gta-6/weapons/baseball-bat | https://www.gtabase.com/images/gta-6/weapons/baseball-bat.jpg
+weapons/1D1EABBB.jpg | https://www.gtabase.com/gta-6/weapons/golf-club | https://www.gtabase.com/images/gta-6/weapons/golf-club.jpg
+weapons/1FEF3CBD.jpg | https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher | https://www.gtabase.com/images/gta-6/weapons/hauners-h-at.jpg
+weapons/218CBD7D.jpg | https://www.gtabase.com/gta-6/weapons/verro | https://www.gtabase.com/images/gta-6/weapons/girardi-verro.jpg
+weapons/29E48687.jpg | https://www.gtabase.com/gta-6/weapons/baseball-bat | https://www.gtabase.com/images/gta-6/weapons/baseball-bat.jpg
+weapons/29EB8AE0.jpg | https://www.gtabase.com/gta-6/weapons/kalinga-50 | https://www.gtabase.com/images/gta-6/weapons/fairview-kalinga-50.jpg
+weapons/2B14D923.jpg | https://www.gtabase.com/gta-6/weapons/golf-club | https://www.gtabase.com/images/gta-6/weapons/golf-club.jpg
+weapons/2E40179C.jpg | https://www.gtabase.com/gta-6/weapons/az1200 | https://www.gtabase.com/images/gta-6/weapons/girardi-az1200.jpg
+weapons/2F824957.jpg | https://www.gtabase.com/gta-6/weapons/ff-sr | https://www.gtabase.com/images/gta-6/weapons/fairview-ff-sr.jpg
+weapons/304358ED.jpg | https://www.gtabase.com/gta-6/weapons/baton | https://www.gtabase.com/images/gta-6/weapons/baton.jpg
+weapons/362C337E.jpg | https://www.gtabase.com/weapons/gta-6/girardi-es9 | https://www.gtabase.com/images/gta-6/weapons/girardi-es9-v2.jpg
+weapons/3B209582.jpg | https://www.gtabase.com/weapons/gta-6/spp-mp9 | https://www.gtabase.com/images/gta-6/weapons/deever-tech-dsg.jpg
+weapons/4969611C.jpg | https://www.gtabase.com/gta-6/weapons/combat-knife | https://www.gtabase.com/images/gta-6/weapons/combat-knife.jpg
+weapons/5EA6E528.jpg | https://www.gtabase.com/gta-6/weapons/micro-smg | https://www.gtabase.com/images/gta-6/weapons/bzi-vatra.jpg
+weapons/6D3C24F6.jpg | https://www.gtabase.com/gta-6/weapons/golf-club | https://www.gtabase.com/images/gta-6/weapons/golf-club.jpg
+weapons/7115D13A.jpg | https://www.gtabase.com/weapons/gta-6/grenade-launcher | https://www.gtabase.com/images/gta-6/weapons/glr40.jpg
+weapons/73C0E6BD.jpg | https://www.gtabase.com/gta-6/weapons/gorse-425 | https://www.gtabase.com/images/gta-6/weapons/fortune-son-gorse-425-v2.jpg
+weapons/74FBF8D2.jpg | https://www.gtabase.com/gta-6/weapons/golf-club | https://www.gtabase.com/images/gta-6/weapons/golf-club.jpg
+weapons/78F78BAD.jpg | https://www.gtabase.com/gta-6/weapons/pd-90 | https://www.gtabase.com/images/gta-6/weapons/adb-pd-90.jpg
+weapons/82ACE2D4.jpg | https://www.gtabase.com/gta-6/weapons/flashbang | https://www.gtabase.com/images/gta-6/weapons/flash-grenade.jpg
+weapons/8A47693C.jpg | https://www.gtabase.com/gta-6/weapons/comshot-12 | https://www.gtabase.com/images/gta-6/weapons/goodwin-comshot-12.jpg
+weapons/8D6185FC.jpg | https://www.gtabase.com/gta-6/weapons/bushcraft-knife | https://www.gtabase.com/images/gta-6/weapons/bushcraft-knife.jpg
+weapons/9A605B86.jpg | https://www.gtabase.com/gta-6/weapons/boomer | https://www.gtabase.com/images/gta-6/weapons/hillinger-boomer.jpg
+weapons/A4C51AAE.jpg | https://www.gtabase.com/gta-6/weapons/super400 | https://www.gtabase.com/images/gta-6/weapons/girardi-super400.jpg
+weapons/B0942FB7.jpg | https://www.gtabase.com/gta-6/weapons/38 | https://www.gtabase.com/images/gta-6/weapons/hawk-little-38-v2.jpg
+weapons/B46F4EFE.jpg | https://www.gtabase.com/gta-6/weapons/es18 | https://www.gtabase.com/images/gta-6/weapons/girardi-es18.jpg
+weapons/BB98E9A9.jpg | https://www.gtabase.com/gta-6/weapons/edc-knife | https://www.gtabase.com/images/gta-6/weapons/edc-knife.jpg
+weapons/C24E18BF.jpg | https://www.gtabase.com/gta-6/weapons/grenade | https://www.gtabase.com/images/gta-6/weapons/frag-grenade.jpg
+weapons/C9B42369.jpg | https://www.gtabase.com/weapons/gta-6/hammer | https://www.gtabase.com/images/gta-6/weapons/hammer.jpg
+weapons/D1882243.jpg | https://www.gtabase.com/weapons/gta-6/combat-mg | https://www.gtabase.com/images/gta-6/weapons/adb-m350.jpg
+weapons/D20C3144.jpg | https://www.gtabase.com/gta-6/weapons/fra | https://www.gtabase.com/images/gta-6/weapons/adb-fra.jpg
+weapons/E685E32F.jpg | https://www.gtabase.com/gta-6/weapons/mediator | https://www.gtabase.com/images/gta-6/weapons/hawk-little-mediator.jpg
+weapons/E9578D10.jpg | https://www.gtabase.com/weapons/gta-6/knuckle-dusters | https://www.gtabase.com/images/gta-6/weapons/brass-knuckles.jpg
+weapons/EC26DA4A.jpg | https://www.gtabase.com/gta-6/weapons/diving-knife | https://www.gtabase.com/images/gta-6/weapons/diving-knife.jpg
+weapons/F238661C.jpg | https://www.gtabase.com/weapons/gta-6/moreland-850 | https://www.gtabase.com/images/gta-6/weapons/fortune-son-moreland-850.jpg
+weapons/F2FB85F4.jpg | https://www.gtabase.com/gta-6/weapons/lmg-6 | https://www.gtabase.com/images/gta-6/weapons/lmg-6.jpg
+weapons/F6F083A9.jpg | https://www.gtabase.com/gta-6/weapons/ff-50 | https://www.gtabase.com/images/gta-6/weapons/fairview-ff-50.jpg
+vehicles/caracara4x4.jpg | https://www.gtabase.com/gta-6/vehicles/caracara-4x4 | https://www.gtabase.com/images/gta-6/vehicles/pickups/caracara-4x4.jpg
+vehicles/jubilee.jpg | https://www.gtabase.com/gta-6/vehicles/jubilee | https://www.gtabase.com/images/gta-6/vehicles/suvs/jubilee.jpg
+vehicles/toros.jpg | https://www.gtabase.com/gta-6/vehicles/toros | https://www.gtabase.com/images/gta-6/vehicles/suvs/toros.jpg
+vehicles/tulip.jpg | https://www.gtabase.com/gta-6/vehicles/tulip | https://www.gtabase.com/images/gta-6/vehicles/muscle/tulip-72.jpg
+weapons/517AB3F0.jpg | https://www.gtabase.com/gta-6/weapons/molotov | https://www.gtabase.com/images/gta-6/weapons/molotov.jpg
+weapons/5875B5DC.jpg | https://www.gtabase.com/weapons/gta-6/klose-k17 | https://www.gtabase.com/images/gta-6/weapons/klose-k17.jpg
+weapons/5DD5E66D.jpg | https://www.gtabase.com/gta-6/weapons/assault-rifle | https://www.gtabase.com/images/gta-6/weapons/kozlov-kz-59.jpg
+
+More GTA VI reference images indexed by LeonidaNav (https://leonidanav.com/sources/).
+vehicles/airtug.jpg | HVY Airtug | https://leonidanav.com/db/vehicles/hvy-airtug.webp
+vehicles/akane.jpg | Declasse Akane | https://leonidanav.com/db/vehicles/declasse-akane.webp
+vehicles/aleutian.jpg | Vapid Aleutian | https://leonidanav.com/db/vehicles/vapid-aleutian.webp
+vehicles/allander.jpg | Karin Allander | https://leonidanav.com/db/vehicles/karin-allander.webp
+vehicles/alvinov1.jpg | Principe Alvino V1 | https://leonidanav.com/db/vehicles/principe-alvino-v1.webp
+vehicles/animus.jpg | Obey Animus | https://leonidanav.com/db/vehicles/obey-animus.webp
+vehicles/aphid.jpg | Bravado Aphid | https://leonidanav.com/db/vehicles/bravado-aphid.webp
+vehicles/astron.jpg | Pfister Astron | https://leonidanav.com/db/vehicles/pfister-astron.webp
+vehicles/azure.jpg | Seashark Azure | https://leonidanav.com/db/vehicles/seashark-azure.webp
+vehicles/biff.jpg | Cartwright Biff | https://leonidanav.com/db/vehicles/cartwright-biff.webp
+vehicles/bison.jpg | Bravado Bison | https://leonidanav.com/db/vehicles/bravado-bison.webp
+vehicles/bison1800.jpg | Bravado Bison 1800 | https://leonidanav.com/db/vehicles/bravado-bison-1800.webp
+vehicles/bison3800.jpg | Bravado Bison 3800 | https://leonidanav.com/db/vehicles/bravado-bison-3800.webp
+vehicles/blast.jpg | Mer-Can Blast | https://leonidanav.com/db/vehicles/mer-can-blast.webp
+vehicles/bmx.jpg | BMX | https://leonidanav.com/db/vehicles/bmx.webp
+vehicles/bogan.jpg | Bravado Bogan | https://leonidanav.com/db/vehicles/bravado-bogan.webp
+vehicles/boxville.jpg | Brute Boxville | https://leonidanav.com/db/vehicles/brute-boxville.webp
+vehicles/brigade.jpg | Hauners Brigade | https://leonidanav.com/db/vehicles/hauners-brigade.webp
+vehicles/carbonizzare.jpg | Grotti Carbonizzare | https://leonidanav.com/db/vehicles/grotti-carbonizzare.webp
+vehicles/carbonrs.jpg | Nagasaki Carbon RS | https://leonidanav.com/db/vehicles/nagasaki-carbon-rs.webp
+vehicles/chavosxs.jpg | Dinka Chavos XS | https://leonidanav.com/db/vehicles/dinka-chavos-xs.webp
+vehicles/clarion.jpg | Clarion | https://leonidanav.com/db/vehicles/clarion.webp
+vehicles/contender.jpg | Karin Contender | https://leonidanav.com/db/vehicles/karin-contender.webp
+vehicles/coquette.jpg | Invetero Coquette | https://leonidanav.com/db/vehicles/invetero-coquette.webp
+vehicles/crake.jpg | Decker Crake | https://leonidanav.com/db/vehicles/decker-crake.webp
+vehicles/cypher.jpg | Übermacht Cypher | https://leonidanav.com/db/vehicles/ubermacht-cypher.webp
+vehicles/deviant.jpg | Schyster Deviant | https://leonidanav.com/db/vehicles/schyster-deviant.webp
+vehicles/dibnah.jpg | Calder Dibnah | https://leonidanav.com/db/vehicles/calder-dibnah.webp
+vehicles/dodo.jpg | Mammoth Dodo | https://leonidanav.com/db/vehicles/mammoth-dodo.webp
+vehicles/dorado.jpg | Bravado Dorado | https://leonidanav.com/db/vehicles/bravado-dorado.webp
+vehicles/dubsta.jpg | Benefactor Dubsta | https://leonidanav.com/db/vehicles/benefactor-dubsta.webp
+vehicles/duster.jpg | Western Company Duster | https://leonidanav.com/db/vehicles/western-company-duster.webp
+vehicles/emerus.jpg | Progen Emerus | https://leonidanav.com/db/vehicles/progen-emerus.webp
+vehicles/enduro.jpg | Dinka Enduro | https://leonidanav.com/db/vehicles/dinka-enduro.webp
+vehicles/erode.jpg | Del Perro Erode | https://leonidanav.com/db/vehicles/del-perro-erode.webp
+vehicles/flatdeck.jpg | Hulls Flatdeck | https://leonidanav.com/db/vehicles/hulls-flatdeck.webp
+vehicles/fr36.jpg | Fathom FR36 | https://leonidanav.com/db/vehicles/fathom-fr36.webp
+vehicles/freighttrailer.jpg | Freight Trailer | https://leonidanav.com/db/vehicles/freight-trailer.webp
+vehicles/ganado.jpg | Vapid Ganado | https://leonidanav.com/db/vehicles/vapid-ganado.webp
+vehicles/granger.jpg | Declasse Granger | https://leonidanav.com/db/vehicles/declasse-granger.webp
+vehicles/granger3600lx.jpg | Declasse Granger 3600LX | https://leonidanav.com/db/vehicles/declasse-granger-3600lx.webp
+vehicles/gresleyxt.jpg | Bravado Gresley XT | https://leonidanav.com/db/vehicles/bravado-gresley-xt.webp
+vehicles/greta.jpg | BF Greta | https://leonidanav.com/db/vehicles/bf-greta.webp
+vehicles/growler.jpg | Pfister Growler | https://leonidanav.com/db/vehicles/pfister-growler.webp
+vehicles/guardiantx2.jpg | Vapid Guardian TX2 | https://leonidanav.com/db/vehicles/vapid-guardian-tx2.webp
+vehicles/hemming.jpg | Rugger Hemming | https://leonidanav.com/db/vehicles/rugger-hemming.webp
+vehicles/intruder.jpg | Karin Intruder | https://leonidanav.com/db/vehicles/karin-intruder.webp
+vehicles/iota.jpg | Maibatsu Iota | https://leonidanav.com/db/vehicles/maibatsu-iota.webp
+vehicles/italirsx.jpg | Grotti Itali RSX | https://leonidanav.com/db/vehicles/grotti-itali-rsx.webp
+vehicles/jet.jpg | Jet | https://leonidanav.com/db/vehicles/jet.webp
+vehicles/kayak.jpg | Crest Kayak | https://leonidanav.com/db/vehicles/crest-kayak.webp
+vehicles/lectro.jpg | Principe Lectro | https://leonidanav.com/db/vehicles/principe-lectro.webp
+vehicles/lombike.jpg | Lombike | https://leonidanav.com/db/vehicles/lombike.webp
+vehicles/lowline.jpg | Vapid Lowline | https://leonidanav.com/db/vehicles/vapid-lowline.webp
+vehicles/mambagt.jpg | Declasse Mamba GT | https://leonidanav.com/db/vehicles/declasse-mamba-gt.webp
+vehicles/manchez.jpg | Maibatsu Manchez | https://leonidanav.com/db/vehicles/maibatsu-manchez.webp
+vehicles/marquis.jpg | Dinka Marquis | https://leonidanav.com/db/vehicles/dinka-marquis.webp
+vehicles/maverick.jpg | Buckingham Maverick | https://leonidanav.com/db/vehicles/buckingham-maverick.webp
+vehicles/mb210.jpg | Jobuilt MB2-10 | https://leonidanav.com/db/vehicles/jobuilt-mb2-10.webp
+vehicles/montagne.jpg | Vapid Montagne | https://leonidanav.com/db/vehicles/vapid-montagne.webp
+vehicles/montagnexl.jpg | Vapid Montagne XL | https://leonidanav.com/db/vehicles/vapid-montagne-xl.webp
+vehicles/neon.jpg | Pfister Neon | https://leonidanav.com/db/vehicles/pfister-neon.webp
+vehicles/nepa.jpg | Dingus Nepa | https://leonidanav.com/db/vehicles/dingus-nepa.webp
+vehicles/nimbe.jpg | Nagasaki Nimbe | https://leonidanav.com/db/vehicles/nagasaki-nimbe.webp
+vehicles/packer.jpg | MTL Packer | https://leonidanav.com/db/vehicles/mtl-packer.webp
+vehicles/penumbra.jpg | Maibatsu Penumbra | https://leonidanav.com/db/vehicles/maibatsu-penumbra.webp
+vehicles/pmp700.jpg | Schyster PMP 700 | https://leonidanav.com/db/vehicles/schyster-pmp-700.webp
+vehicles/ragno.jpg | Taci Ragno | https://leonidanav.com/db/vehicles/taci-ragno.webp
+vehicles/raiden.jpg | Coil Raiden | https://leonidanav.com/db/vehicles/coil-raiden.webp
+vehicles/reblagts.jpg | Übermacht Rebla GTS | https://leonidanav.com/db/vehicles/ubermacht-rebla-gts.webp
+vehicles/reclaimer.jpg | Vapid Reclaimer | https://leonidanav.com/db/vehicles/vapid-reclaimer.webp
+vehicles/rhode.jpg | Rugger Rhode | https://leonidanav.com/db/vehicles/rugger-rhode.webp
+vehicles/ridgway.jpg | Hauners Ridgway | https://leonidanav.com/db/vehicles/hauners-ridgway.webp
+vehicles/ripley.jpg | HVY Ripley | https://leonidanav.com/db/vehicles/hvy-ripley.webp
+vehicles/rubble.jpg | JoBuilt Rubble | https://leonidanav.com/db/vehicles/jobuilt-rubble.webp
+vehicles/rumpo.jpg | Vapid Rumpo | https://leonidanav.com/db/vehicles/vapid-rumpo.webp
+vehicles/sandkingxt.jpg | Vapid Sandking XT | https://leonidanav.com/db/vehicles/vapid-sandking-xt.webp
+vehicles/schafters.jpg | Benefactor Schafter S | https://leonidanav.com/db/vehicles/benefactor-schafter-s.webp
+vehicles/schutzen.jpg | Benefactor Schutzen | https://leonidanav.com/db/vehicles/benefactor-schutzen.webp
+vehicles/seacab.jpg | Hulls Seacab | https://leonidanav.com/db/vehicles/hulls-seacab.webp
+vehicles/seaenchantress.jpg | Hulls Sea Enchantress | https://leonidanav.com/db/vehicles/hulls-sea-enchantress.webp
+vehicles/sedna.jpg | Seashark Sedna | https://leonidanav.com/db/vehicles/seashark-sedna.webp
+vehicles/sfb1000.jpg | Nagasaki SFB 1000 | https://leonidanav.com/db/vehicles/nagasaki-sfb-1000.webp
+vehicles/shamal.jpg | Buckingham Shamal | https://leonidanav.com/db/vehicles/buckingham-shamal.webp
+vehicles/shasa.jpg | Shasa | https://leonidanav.com/db/vehicles/shasa.webp
+vehicles/shifter.jpg | Vapid Shifter | https://leonidanav.com/db/vehicles/vapid-shifter.webp
+vehicles/shuttle.jpg | Vapid Shuttle | https://leonidanav.com/db/vehicles/vapid-shuttle.webp
+vehicles/speeder700gt.jpg | Speeder 700 GT | https://leonidanav.com/db/vehicles/speeder-700-gt.webp
+vehicles/speedo.jpg | Vapid Speedo | https://leonidanav.com/db/vehicles/vapid-speedo.webp
+vehicles/spritz.jpg | Benefactor Spritz | https://leonidanav.com/db/vehicles/benefactor-spritz.webp
+vehicles/squalo.jpg | Shitzu Squalo | https://leonidanav.com/db/vehicles/shitzu-squalo.webp
+vehicles/stanierg2.jpg | Vapid Stanier G2 | https://leonidanav.com/db/vehicles/vapid-stanier-g2.webp
+vehicles/sugoi.jpg | Dinka Sugoi | https://leonidanav.com/db/vehicles/dinka-sugoi.webp
+vehicles/swift.jpg | Buckingham Swift | https://leonidanav.com/db/vehicles/buckingham-swift.webp
+vehicles/tempesta.jpg | Pegassi Tempesta | https://leonidanav.com/db/vehicles/pegassi-tempesta.webp
+vehicles/thrax.jpg | Truffade Thrax | https://leonidanav.com/db/vehicles/truffade-thrax.webp
+vehicles/torlan.jpg | Calder Torlan | https://leonidanav.com/db/vehicles/calder-torlan.webp
+vehicles/valkyrie.jpg | Buckingham Valkyrie | https://leonidanav.com/db/vehicles/buckingham-valkyrie.webp
+vehicles/vectre.jpg | Emperor Vectre | https://leonidanav.com/db/vehicles/emperor-vectre.webp
+vehicles/verus.jpg | Dinka Verus | https://leonidanav.com/db/vehicles/dinka-verus.webp
+vehicles/vitello.jpg | Pegassi Vitello | https://leonidanav.com/db/vehicles/pegassi-vitello.webp
+vehicles/vivanite.jpg | Karin Vivanite | https://leonidanav.com/db/vehicles/karin-vivanite.webp
+vehicles/volatus.jpg | Buckingham Volatus | https://leonidanav.com/db/vehicles/buckingham-volatus.webp
+vehicles/vstr.jpg | Albany V-STR | https://leonidanav.com/db/vehicles/albany-v-str.webp
+vehicles/wastelander.jpg | MTL Wastelander | https://leonidanav.com/db/vehicles/mtl-wastelander.webp
+vehicles/xls.jpg | Benefactor XLS | https://leonidanav.com/db/vehicles/benefactor-xls.webp
+vehicles/yakuruna.jpg | Yakuruna | https://leonidanav.com/db/vehicles/yakuruna.webp
+vehicles/yosemite1500.jpg | Declasse Yosemite 1500 | https://leonidanav.com/db/vehicles/declasse-yosemite-1500.webp
+weapons/34AF1DB6.jpg | Micro SMG | https://leonidanav.com/db/weapons/micro-smg.webp
+weapons/91565D94.jpg | Machine Pistol | https://leonidanav.com/db/weapons/machine-pistol.webp
+weapons/A13BCF8E.jpg | Assault Rifle | https://leonidanav.com/db/weapons/assault-rifle.webp
+weapons/B4CEB6BD.jpg | Carbine Rifle | https://leonidanav.com/db/weapons/carbine-rifle.webp
+weapons/B935906B.jpg | Assault Rifle | https://leonidanav.com/db/weapons/assault-rifle.webp
+weapons/E9203A47.jpg | Assault Rifle | https://leonidanav.com/db/weapons/assault-rifle.webp
+
+More weapon previews from the Prospective GG Leonida Weapons Registry.
+weapons/796A1F2A.jpg | Hawk & Little Morgan | https://prospective-gg.com/gta-vi/database/weapons/hawk-little-morgan | https://prospective-gg.com/gta-vi/weapons/hawk-little-morgan-render.webp
+
+3D model thumbnails from GTA VI Explorer, matched to game model names or unique weapon display names.
+vehicles/216cstreamer.jpg | https://six.mics.dev/vehicles/streamer-216-c | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0014_216cstreamer_mid.webp
+vehicles/airbus.jpg | https://six.mics.dev/vehicles/airport-bus | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0233_airbus_mid_w_f6.webp
+vehicles/airgator.jpg | https://six.mics.dev/vehicles/airboat-09 | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0038_airgator_mid_f4.webp
+vehicles/airmule.jpg | https://six.mics.dev/vehicles?item=airmule | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0050_airmule_mid_f6.webp
+vehicles/ambulance.jpg | https://six.mics.dev/vehicles/ambulance | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_5f9e687f_ambulance_mid_w.webp
+vehicles/ambulance2.jpg | https://six.mics.dev/vehicles/ambulance | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_533cf476_ambulance2_mid_f4.webp
+vehicles/apc.jpg | https://six.mics.dev/vehicles/apc | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0175_apc_mid_w.webp
+vehicles/arcturus.jpg | https://six.mics.dev/vehicles/93-arcturus | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_235bc9a2_arcturus_mid_w_f6.webp
+vehicles/asterope2.jpg | https://six.mics.dev/vehicles/asterope-gz | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_2d579c2b_asterope2_mid_w.webp
+vehicles/avarus.jpg | https://six.mics.dev/vehicles/avarus | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0135_avarus_mid_w.webp
+vehicles/baletrailer.jpg | https://six.mics.dev/vehicles/bale-trailer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0220_baletrailer_mid_f4.webp
+vehicles/baller2.jpg | https://six.mics.dev/vehicles/baller | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_131b32ec_baller2_mid_w_f6.webp
+vehicles/baller8.jpg | https://six.mics.dev/vehicles/baller-st-d | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0261_baller8_mid_w_f6.webp
+vehicles/bandito.jpg | https://six.mics.dev/vehicles/77-bandito | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0085_bandito_mid_w.webp
+vehicles/benson.jpg | https://six.mics.dev/vehicles/97-benson | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_25aa1528_benson_mid_w.webp
+vehicles/bfinjection4.jpg | https://six.mics.dev/vehicles/73-injection | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0074_bfinjection4_mid_w.webp
+vehicles/bison4.jpg | https://six.mics.dev/vehicles/95-bison | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0098_bison4_mid_b.webp
+vehicles/bison900.jpg | https://six.mics.dev/vehicles/95-bison-900 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0092_bison900_mid_b.webp
+vehicles/blade500.jpg | https://six.mics.dev/vehicles/blade | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0145_blade500_mid.webp
+vehicles/blazer4.jpg | https://six.mics.dev/vehicles/street-blazer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0155_blazer4_mid_w.webp
+vehicles/blista2.jpg | https://six.mics.dev/vehicles/blista | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0040_blista2_mid_w_f6.webp
+vehicles/bobcatxl.jpg | https://six.mics.dev/vehicles/84-bobcat-xl | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0088_bobcatxl_mid_b.webp
+vehicles/bombora.jpg | https://six.mics.dev/vehicles/bombora | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0179_bombora_mid.webp
+vehicles/buccaneer.jpg | https://six.mics.dev/vehicles/65-buccaneer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0051_buccaneer_mid_w.webp
+vehicles/buffalo.jpg | https://six.mics.dev/vehicles/07-buffalo | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0008_buffalo_mid_f6.webp
+vehicles/buffalo6.jpg | https://six.mics.dev/vehicles/19-buffalo | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0290_buffalo6_mid_w_f6.webp
+vehicles/bulldozer.jpg | https://six.mics.dev/vehicles/bulldozer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0240_bulldozer_mid_w.webp
+vehicles/burrito.jpg | https://six.mics.dev/vehicles/98-burrito | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0077_burrito_mid_w.webp
+vehicles/bus2.jpg | https://six.mics.dev/vehicles/bus | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0225_bus2_mid_w_f6.webp
+vehicles/buzzard.jpg | https://six.mics.dev/vehicles/buzzard | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0017_buzzard_mid_f6.webp
+vehicles/caddy.jpg | https://six.mics.dev/vehicles/caddy | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0152_caddy_mid_w_f6.webp
+vehicles/caddy2.jpg | https://six.mics.dev/vehicles/82-caddy | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0194_caddy2_mid_w.webp
+vehicles/calder.jpg | https://six.mics.dev/vehicles/cb69 | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0034_calder_mid_f6.webp
+vehicles/cargobob.jpg | https://six.mics.dev/vehicles/cargobob | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0004_cargobob_mid_f6.webp
+vehicles/cavalcade3.jpg | https://six.mics.dev/vehicles/cavalcade-xl | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_c99d9b00_cavalcade3_mid_f4.webp
+vehicles/cheetah2.jpg | https://six.mics.dev/vehicles/95-cheetah | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0248_cheetah2_mid_w_f6.webp
+vehicles/chino.jpg | https://six.mics.dev/vehicles/65-chino | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0079_chino_mid_w.webp
+vehicles/cliffhanger.jpg | https://six.mics.dev/vehicles/72-cliffhanger | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0151_cliffhanger_mid_w.webp
+vehicles/coach.jpg | https://six.mics.dev/vehicles/dashound | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0219_coach_mid_w_f6.webp
+vehicles/coastguard.jpg | https://six.mics.dev/vehicles/garda | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0006_coastguard_mid.webp
+vehicles/comet7.jpg | https://six.mics.dev/vehicles/comet-s2 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_34231f55_comet7_mid_f6.webp
+vehicles/cometretro.jpg | https://six.mics.dev/vehicles/88-comet | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0042_cometretro_mid_f4.webp
+vehicles/coquette2.jpg | https://six.mics.dev/vehicles/coquette | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0080_coquette2_mid_w_f6.webp
+vehicles/coquette4.jpg | https://six.mics.dev/vehicles/coquette | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0062_coquette4_mid_w.webp
+vehicles/crane.jpg | https://six.mics.dev/vehicles/cr5013 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0177_crane_mid_w.webp
+vehicles/crawler.jpg | https://six.mics.dev/vehicles/82-crawler | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0078_crawler_mid_w.webp
+vehicles/cretacean.jpg | https://six.mics.dev/vehicles/cretacean | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0003_cretacean_mid_f4.webp
+vehicles/cruiser.jpg | https://six.mics.dev/vehicles/cruiser | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_bb652486_cruiser_mid_w.webp
+vehicles/crusher.jpg | https://six.mics.dev/vehicles/crusher | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0231_crusher_mid_w.webp
+vehicles/declasse500.jpg | https://six.mics.dev/vehicles/55-bobcat-500 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0097_declasse500_mid_b.webp
+vehicles/devanity.jpg | https://six.mics.dev/vehicles/59-devanity | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0005_devanity_mid_w_f6.webp
+vehicles/digger.jpg | https://six.mics.dev/vehicles/b3000-excavator | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0185_digger_mid_w.webp
+vehicles/dinghy.jpg | https://six.mics.dev/vehicles/como | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0201_dinghy_mid.webp
+vehicles/dominator7.jpg | https://six.mics.dev/vehicles/dominator-asp | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0084_dominator7_mid_w_f6.webp
+vehicles/dominator9.jpg | https://six.mics.dev/vehicles/dominator-gt | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0202_dominator9_mid_f4.webp
+vehicles/dominatorbuggy.jpg | https://six.mics.dev/vehicles/67-dominator-buggy | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0052_dominatorbuggy_mid_w.webp
+vehicles/dominatorclassic.jpg | https://six.mics.dev/vehicles/65-dominator | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0014_dominatorclassic_mid_w.webp
+vehicles/double.jpg | https://six.mics.dev/vehicles/03-double-t | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0129_double_mid_w.webp
+vehicles/drafter.jpg | https://six.mics.dev/vehicles/8f-drafter | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0013_drafter_mid_w_f6.webp
+vehicles/dump.jpg | https://six.mics.dev/vehicles/dump | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0101_dump_mid_w.webp
+vehicles/duster2.jpg | https://six.mics.dev/vehicles?item=duster2 | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0026_duster2_mid_f6.webp
+vehicles/dzy200.jpg | https://six.mics.dev/vehicles/dzy | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_bc408b64_dzy200_mid_f6.webp
+vehicles/dzy80.jpg | https://six.mics.dev/vehicles/dzy | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_c0a4ce5c_dzy80_mid_f6.webp
+vehicles/eboost.jpg | https://six.mics.dev/vehicles/fan-e | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_1149b06d_eboost_mid_f4.webp
+vehicles/elegy.jpg | https://six.mics.dev/vehicles/90-elegy | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0221_elegy_mid_f4.webp
+vehicles/emperor.jpg | https://six.mics.dev/vehicles/85-emperor | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0004_emperor_mid_w.webp
+vehicles/esskey.jpg | https://six.mics.dev/vehicles/donnies-85-blista | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0130_esskey_mid_w.webp
+vehicles/fcr.jpg | https://six.mics.dev/vehicles/fcr-1000 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0128_fcr_mid_w.webp
+vehicles/feroci.jpg | https://six.mics.dev/vehicles/98-feroci | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0226_feroci_mid_f6.webp
+vehicles/firetruk2.jpg | https://six.mics.dev/vehicles/fire-truck | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0180_firetruk2_mid_w_f6.webp
+vehicles/forklift.jpg | https://six.mics.dev/vehicles/lifta | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0138_forklift_mid_w.webp
+vehicles/fortune.jpg | https://six.mics.dev/vehicles/fortune | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0022_fortune_mid_f4.webp
+vehicles/freight.jpg | https://six.mics.dev/vehicles/freight-train | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0259_freight_mid_f6.webp
+vehicles/freightcar.jpg | https://six.mics.dev/vehicles?item=freightcar | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0134_freightcar_mid.webp
+vehicles/freightgrain.jpg | https://six.mics.dev/vehicles?item=freightgrain | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0090_freightgrain_mid.webp
+vehicles/furrowtc2350.jpg | https://six.mics.dev/vehicles/furrow-tc-2350 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0117_furrowtc2350_mid_w.webp
+vehicles/futo.jpg | https://six.mics.dev/vehicles/85-futo | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0039_futo_mid_w_f6.webp
+vehicles/gauntlet4.jpg | https://six.mics.dev/vehicles/gauntlet-hellfire | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0027_gauntlet4_mid_w.webp
+vehicles/gauntlet5.jpg | https://six.mics.dev/vehicles/69-gauntlet-custom | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0032_gauntlet5_mid_w.webp
+vehicles/golfcarthotrod.jpg | https://six.mics.dev/vehicles/32-golfer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0146_golfcarthotrod_mid_f4.webp
+vehicles/graintrailer.jpg | https://six.mics.dev/vehicles?item=graintrailer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0144_graintrailer_mid_w.webp
+vehicles/grouse.jpg | https://six.mics.dev/vehicles/92-grouse | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0049_grouse_mid_w_f6.webp
+vehicles/hauler.jpg | https://six.mics.dev/vehicles/hauler | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0264_hauler_mid_w_f6.webp
+vehicles/hellion.jpg | https://six.mics.dev/vehicles/95-hellion | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_c234efc2_hellion_mid_w.webp
+vehicles/hermes.jpg | https://six.mics.dev/vehicles/50-hermes | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0038_hermes_mid_f4.webp
+vehicles/hustler.jpg | https://six.mics.dev/vehicles/32-hustler | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0094_hustler_mid_w.webp
+vehicles/impaler5.jpg | https://six.mics.dev/vehicles/95-impaler-sz | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_3584eff0_impaler5_mid_w.webp
+vehicles/impaler6.jpg | https://six.mics.dev/vehicles/80-impaler | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_46b31779_impaler6_mid_w.webp
+vehicles/infernus2.jpg | https://six.mics.dev/vehicles/96-infernus | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_42038d91_infernus2_mid_w.webp
+vehicles/inflatableflamingo.jpg | https://six.mics.dev/vehicles?item=inflatableflamingo | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_992fb578_inflatableflamingo_mid.webp
+vehicles/inflatabletowring.jpg | https://six.mics.dev/vehicles?item=inflatabletowring | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_eb4fe6f6_inflatabletowring_mid_f4.webp
+vehicles/jet2.jpg | https://six.mics.dev/vehicles?item=jet2 | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0005_jet2_mid.webp
+vehicles/journey.jpg | https://six.mics.dev/vehicles/78-journey | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0208_journey_mid_f6.webp
+vehicles/kamacho.jpg | https://six.mics.dev/vehicles/kamacho | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0064_kamacho_mid_f4.webp
+vehicles/landstalker2.jpg | https://six.mics.dev/vehicles/landstalker-xl | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_22ebc248_landstalker2_mid_f6.webp
+vehicles/lasso.jpg | https://six.mics.dev/vehicles/90-lasso | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0002_lasso_mid_w_f6.webp
+vehicles/lazer.jpg | https://six.mics.dev/vehicles/p-996-lazer | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0023_lazer_mid_w_f6.webp
+vehicles/lurepredator.jpg | https://six.mics.dev/vehicles/l35p | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0137_lurepredator_mid.webp
+vehicles/mallard.jpg | https://six.mics.dev/vehicles/mallard | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0035_mallard_mid_f4.webp
+vehicles/mammatus.jpg | https://six.mics.dev/vehicles/mammatus | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0028_mammatus_mid.webp
+vehicles/manana.jpg | https://six.mics.dev/vehicles/77-manana | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0036_manana_mid_w_f6.webp
+vehicles/marshall.jpg | https://six.mics.dev/vehicles/20-marshall | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0230_marshall_mid_b.webp
+vehicles/meritlx.jpg | https://six.mics.dev/vehicles/20-impaler | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_d1e8b1bc_meritlx_mid_w_f6.webp
+vehicles/mesa.jpg | https://six.mics.dev/vehicles/mesa | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0273_mesa_mid_w.webp
+vehicles/metromule.jpg | https://six.mics.dev/vehicles/metromule | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0026_metromule_mid.webp
+vehicles/metrotrain2.jpg | https://six.mics.dev/vehicles/metrotrain | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0172_metrotrain2_mid.webp
+vehicles/minivan.jpg | https://six.mics.dev/vehicles/sojourn | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_555fbfbc_minivan_mid_w_f6.webp
+vehicles/mobilityscooter.jpg | https://six.mics.dev/vehicles/boomazoom | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_8b93d4dd_mobilityscooter_mid_w.webp
+vehicles/montagnepu.jpg | https://six.mics.dev/vehicles/montagne-pickup | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0037_montagnepu_mid_b.webp
+vehicles/moocher.jpg | https://six.mics.dev/vehicles/83-moocher | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0205_moocher_mid_w.webp
+vehicles/muckspreader.jpg | https://six.mics.dev/vehicles?item=muckspreader | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0178_muckspreader_mid_f4.webp
+vehicles/nightblade2.jpg | https://six.mics.dev/vehicles/nightblade | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0142_nightblade2_mid_f4.webp
+vehicles/nimbus.jpg | https://six.mics.dev/vehicles/nimbus | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0010_nimbus_mid.webp
+vehicles/outlaw.jpg | https://six.mics.dev/vehicles/outlaw | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0270_outlaw_mid_f4.webp
+vehicles/paragon.jpg | https://six.mics.dev/vehicles/paragon | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_f2f283d0_paragon_mid_w.webp
+vehicles/parkland.jpg | https://six.mics.dev/vehicles/71-parkland | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0277_parkland_mid_w_f6.webp
+vehicles/patriot3.jpg | https://six.mics.dev/vehicles/92-patriot | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0183_patriot3_mid_w.webp
+vehicles/penumbraff.jpg | https://six.mics.dev/vehicles/97-penumbra-ff | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0251_penumbraff_mid_w_f6.webp
+vehicles/phantom3.jpg | https://six.mics.dev/vehicles/81-phantom-custom | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0170_phantom3_mid_w.webp
+vehicles/phoenix.jpg | https://six.mics.dev/vehicles/77-phoenix | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0065_phoenix_mid_w_f6.webp
+vehicles/picador.jpg | https://six.mics.dev/vehicles/72-picador | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0066_picador_mid_w_f6.webp
+vehicles/polmav.jpg | https://six.mics.dev/vehicles/police-maverick | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0029_polmav_mid_f6.webp
+vehicles/pontoon.jpg | https://six.mics.dev/vehicles/pontoon | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0031_pontoon_mid.webp
+vehicles/pulsebike.jpg | https://six.mics.dev/vehicles?item=pulsebike | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0184_pulsebike_mid_f4.webp
+vehicles/quadtrailer.jpg | https://six.mics.dev/vehicles/quad-trailer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0287_quadtrailer_mid.webp
+vehicles/rancher.jpg | https://six.mics.dev/vehicles/86-rancher | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0070_rancher_mid_b.webp
+vehicles/rebel.jpg | https://six.mics.dev/vehicles/84-rebel | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0095_rebel_mid_b.webp
+vehicles/reclaimerclassic.jpg | https://six.mics.dev/vehicles/70-reclaimer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0089_reclaimerclassic_mid_b.webp
+vehicles/rentalbus.jpg | https://six.mics.dev/vehicles/rental-bus | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0227_rentalbus_mid_w_f6.webp
+vehicles/rhino.jpg | https://six.mics.dev/vehicles/rhino-tank | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0168_rhino_mid_w.webp
+vehicles/riata.jpg | https://six.mics.dev/vehicles/riata | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0016_riata_mid_w_f6.webp
+vehicles/riataclassic.jpg | https://six.mics.dev/vehicles/70-riata | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0086_riataclassic_mid_f4.webp
+vehicles/riot.jpg | https://six.mics.dev/vehicles/police-riot | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0285_riot_mid_w.webp
+vehicles/ruiner.jpg | https://six.mics.dev/vehicles/82-ruiner | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0003_ruiner_mid_w_f6.webp
+vehicles/sandking_4dr.jpg | https://six.mics.dev/vehicles/sandking-xl | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0222_sandking_4dr_mid_f4.webp
+vehicles/schafter3.jpg | https://six.mics.dev/vehicles/schafter-v12 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_01e9e0f7_schafter3_mid_w.webp
+vehicles/scorcher.jpg | https://six.mics.dev/vehicles/scorcher | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0217_scorcher_mid_w.webp
+vehicles/seashark.jpg | https://six.mics.dev/vehicles/hydroblast | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0045_seashark_mid.webp
+vehicles/seasparrow.jpg | https://six.mics.dev/vehicles/sea-sparrow | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0013_seasparrow_mid_f6.webp
+vehicles/sentinelclassic2.jpg | https://six.mics.dev/vehicles/85-sentinel | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0047_sentinelclassic2_mid_w.webp
+vehicles/skivvy.jpg | https://six.mics.dev/vehicles/l20s | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0160_skivvy_mid.webp
+vehicles/slamvan.jpg | https://six.mics.dev/vehicles/56-slamvan | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0107_slamvan_mid_b.webp
+vehicles/sovereign107.jpg | https://six.mics.dev/vehicles/sovereign-107 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0108_sovereign107_mid_w_f6.webp
+vehicles/sprayer.jpg | https://six.mics.dev/vehicles/sprayer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0174_sprayer_mid_f4.webp
+vehicles/spreader.jpg | https://six.mics.dev/vehicles/spreader | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0271_spreader_mid_f6.webp
+vehicles/stallion.jpg | https://six.mics.dev/vehicles/68-stallion | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0061_stallion_mid_w.webp
+vehicles/stanier.jpg | https://six.mics.dev/vehicles/98-stanier | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_de75a7a0_stanier_mid_w.webp
+vehicles/stanier55.jpg | https://six.mics.dev/vehicles/55-stanier | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0043_stanier55_mid_w.webp
+vehicles/stockade.jpg | https://six.mics.dev/vehicles/99-stockade | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0262_stockade_mid_w.webp
+vehicles/sultan.jpg | https://six.mics.dev/vehicles/sultan | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0289_sultan_mid_w.webp
+vehicles/sungrazer.jpg | https://six.mics.dev/vehicles/61-sungrazer | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0044_sungrazer_mid_w_f6.webp
+vehicles/swamp.jpg | https://six.mics.dev/vehicles/swamp-blaster | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0100_swamp_mid_f4.webp
+vehicles/taco.jpg | https://six.mics.dev/vehicles?item=taco | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0298_taco_mid_w.webp
+vehicles/tailgater2.jpg | https://six.mics.dev/vehicles/tailgater-s | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0242_tailgater2_mid_w.webp
+vehicles/tankercar.jpg | https://six.mics.dev/vehicles?item=tankercar | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0103_tankercar_mid.webp
+vehicles/tao.jpg | https://six.mics.dev/vehicles/tao | https://six.mics.dev/explorer/assets/thumbs_hq/airsea_0036_tao_mid_f6.webp
+vehicles/telehandler.jpg | https://six.mics.dev/vehicles/th42-telehandler | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0063_telehandler_mid_f6.webp
+vehicles/tiptruck.jpg | https://six.mics.dev/vehicles/d7700 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0267_tiptruck_mid_w_f6.webp
+vehicles/towtruck.jpg | https://six.mics.dev/vehicles/80-yankee | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0274_towtruck_mid_w.webp
+vehicles/tractor2.jpg | https://six.mics.dev/vehicles/99-fieldmaster | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0105_tractor2_mid_w.webp
+vehicles/traileradvert.jpg | https://six.mics.dev/vehicles?item=traileradvert | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_1e747c49_traileradvert_mid.webp
+vehicles/trailerbaggage1.jpg | https://six.mics.dev/vehicles?item=trailerbaggage1 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_d9b9de78_trailerbaggage1_mid_w.webp
+vehicles/trailerbaggage2.jpg | https://six.mics.dev/vehicles?item=trailerbaggage2 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0281_trailerbaggage2_mid_w.webp
+vehicles/trailerboats1.jpg | https://six.mics.dev/vehicles?item=trailerboats1 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0accb226_trailerboats1_mid.webp
+vehicles/trailerboats2.jpg | https://six.mics.dev/vehicles?item=trailerboats2 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0204_trailerboats2_mid.webp
+vehicles/trailerboats3.jpg | https://six.mics.dev/vehicles?item=trailerboats3 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0181_trailerboats3_mid_w_f6.webp
+vehicles/trailerboats4.jpg | https://six.mics.dev/vehicles?item=trailerboats4 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0158_trailerboats4_mid_w.webp
+vehicles/trailerboats5.jpg | https://six.mics.dev/vehicles?item=trailerboats5 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0149_trailerboats5_mid_w.webp
+vehicles/trailerbox.jpg | https://six.mics.dev/vehicles?item=trailerbox | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0239_trailerbox_mid.webp
+vehicles/trailercar.jpg | https://six.mics.dev/vehicles?item=trailercar | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0166_trailercar_mid_w.webp
+vehicles/trailerfood.jpg | https://six.mics.dev/vehicles?item=trailerfood | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0206_trailerfood_mid_w.webp
+vehicles/trailerfuel.jpg | https://six.mics.dev/vehicles?item=trailerfuel | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0215_trailerfuel_mid.webp
+vehicles/trailergenerator.jpg | https://six.mics.dev/vehicles?item=trailergenerator | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0236_trailergenerator_mid_w.webp
+vehicles/trailergooseneck.jpg | https://six.mics.dev/vehicles?item=trailergooseneck | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0115_trailergooseneck_mid_w.webp
+vehicles/trailerjetfuel.jpg | https://six.mics.dev/vehicles?item=trailerjetfuel | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0218_trailerjetfuel_mid_w.webp
+vehicles/trailerlivestock.jpg | https://six.mics.dev/vehicles?item=trailerlivestock | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0106_trailerlivestock_mid_w.webp
+vehicles/trailermotorbike.jpg | https://six.mics.dev/vehicles?item=trailermotorbike | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_3196f82e_trailermotorbike_mid.webp
+vehicles/trailers.jpg | https://six.mics.dev/vehicles?item=trailers | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0249_trailers_mid_w.webp
+vehicles/trailersmall.jpg | https://six.mics.dev/vehicles?item=trailersmall | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_517701fc_trailersmall_mid.webp
+vehicles/trailersmoker.jpg | https://six.mics.dev/vehicles?item=trailersmoker | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0224_trailersmoker_mid.webp
+vehicles/trailertip.jpg | https://six.mics.dev/vehicles?item=trailertip | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0207_trailertip_mid.webp
+vehicles/traileruld1.jpg | https://six.mics.dev/vehicles?item=traileruld1 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_8df540d1_traileruld1_mid_w.webp
+vehicles/traileruld2.jpg | https://six.mics.dev/vehicles?item=traileruld2 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0263_traileruld2_mid_w.webp
+vehicles/trailerwyman.jpg | https://six.mics.dev/vehicles?item=trailerwyman | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_2004adee_trailerwyman_mid_w.webp
+vehicles/train.jpg | https://six.mics.dev/vehicles?item=train | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0199_train_mid_f6.webp
+vehicles/traincar2.jpg | https://six.mics.dev/vehicles?item=traincar2 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0073_traincar2_mid_w_f6.webp
+vehicles/transgressor.jpg | https://six.mics.dev/vehicles/67-transgressor | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0058_transgressor_mid_w.webp
+vehicles/tribike.jpg | https://six.mics.dev/vehicles/aerobike | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0245_tribike_mid_w.webp
+vehicles/trotter.jpg | https://six.mics.dev/vehicles/95-trotter | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0188_trotter_mid_f6.webp
+vehicles/tulip2.jpg | https://six.mics.dev/vehicles/78-tulip-m-100 | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0015_tulip2_mid_w.webp
+vehicles/vamos.jpg | https://six.mics.dev/vehicles/74-vamos | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0046_vamos_mid_w.webp
+vehicles/vigero3.jpg | https://six.mics.dev/vehicles/vigero-zx | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0269_vigero3_mid_f4.webp
+vehicles/voyager.jpg | https://six.mics.dev/vehicles/voyager | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0093_voyager_mid_w.webp
+vehicles/walton.jpg | https://six.mics.dev/vehicles/81-walton | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0059_walton_mid_b.webp
+vehicles/wheelchair.jpg | https://six.mics.dev/vehicles/wheelchair | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_73d25479_wheelchair_mid_f5.webp
+vehicles/willard.jpg | https://six.mics.dev/vehicles/transient | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_d5e4e0ef_willard_mid_f6.webp
+vehicles/windsor2.jpg | https://six.mics.dev/vehicles/windsor-drop | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0214_windsor2_mid_f4.webp
+vehicles/woodland.jpg | https://six.mics.dev/vehicles/85-woodland | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0009_woodland_mid_w.webp
+vehicles/wymankitcar.jpg | https://six.mics.dev/vehicles?item=wymankitcar | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0055_wymankitcar_mid_w.webp
+vehicles/yosemite.jpg | https://six.mics.dev/vehicles/67-yosemite | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0067_yosemite_mid_b.webp
+vehicles/youga2.jpg | https://six.mics.dev/vehicles/74-youga | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0024_youga2_mid_w_f6.webp
+vehicles/yougaxl.jpg | https://six.mics.dev/vehicles/79-youga-xl | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0029_yougaxl_mid_w.webp
+vehicles/zion2.jpg | https://six.mics.dev/vehicles/apoc | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0235_zion2_mid_w_f6.webp
+vehicles/zombieb.jpg | https://six.mics.dev/vehicles/zombie-bobber | https://six.mics.dev/explorer/assets/thumbs_hq/vehicles_0157_zombieb_mid_f4.webp
+
+Weapon screenshots from the Prospective GG Leonida Weapons Registry.
+weapons/01B42DD9.jpg | Kozlov Hind | https://prospective-gg.com/gta-vi/database/weapons/kozlov-hind | https://prospective-gg.com/gta-vi/weapons/screens/kozlov-hind.webp
+weapons/1CDD313E.jpg | Hillinger Heathen | https://prospective-gg.com/gta-vi/database/weapons/hillinger-heathen | https://prospective-gg.com/gta-vi/weapons/screens/hillinger-heathen.webp
+weapons/241C85A2.jpg | Wortham W-10 | https://prospective-gg.com/gta-vi/database/weapons/wortham-w-10 | https://prospective-gg.com/gta-vi/weapons/screens/wortham-w-10.webp
+weapons/25DCBACC.jpg | Pool Cue | https://prospective-gg.com/gta-vi/database/weapons/pool-cue | https://prospective-gg.com/gta-vi/weapons/pool-cue-01.webp
+weapons/25EAE03C.jpg | Sticky Bomb | https://prospective-gg.com/gta-vi/database/weapons/sticky-bomb | https://prospective-gg.com/gta-vi/weapons/screens/sticky-bomb.webp
+weapons/298D4E30.jpg | Duke 556 | https://prospective-gg.com/gta-vi/database/weapons/duke-556 | https://prospective-gg.com/gta-vi/weapons/duke-556-shop.webp
+weapons/3A7F4DE1.jpg | Shrewsbury Drifter | https://prospective-gg.com/gta-vi/database/weapons/shrewsbury-drifter | https://prospective-gg.com/gta-vi/weapons/screens/shrewsbury-drifter.webp
+weapons/3DB03763.jpg | Shrewsbury SM-69 | https://prospective-gg.com/gta-vi/database/weapons/shrewsbury-sm-69 | https://prospective-gg.com/gta-vi/weapons/screens/shrewsbury-sm-69.webp
+weapons/3DEF9F33.jpg | Switchblade | https://prospective-gg.com/gta-vi/database/weapons/switchblade | https://prospective-gg.com/gta-vi/weapons/screens/switchblade.webp
+weapons/40C2BFB8.jpg | Wortham WCR1 | https://prospective-gg.com/gta-vi/database/weapons/wortham-wcr1 | https://prospective-gg.com/gta-vi/weapons/screens/wortham-wcr1.webp
+weapons/42A2194A.jpg | Schlamm DW-9 | https://prospective-gg.com/gta-vi/database/weapons/schlamm-dw-9 | https://prospective-gg.com/gta-vi/weapons/screens/schlamm-dw-9.webp
+weapons/5694B416.jpg | Wortham W-22 | https://prospective-gg.com/gta-vi/database/weapons/wortham-w-22 | https://prospective-gg.com/gta-vi/weapons/screens/wortham-w-22.webp
+weapons/58A6DAA2.jpg | Klose K17 MCD | https://prospective-gg.com/gta-vi/database/weapons/klose-k17-mcd | https://prospective-gg.com/gta-vi/weapons/screens/klose-k17-mcd.webp
+weapons/62315124.jpg | Kozlov KVGA-12 | https://prospective-gg.com/gta-vi/database/weapons/kozlov-kvga-12 | https://prospective-gg.com/gta-vi/weapons/screens/kozlov-kvga-12.webp
+weapons/63900E61.jpg | Duke Mustang .357 | https://prospective-gg.com/gta-vi/database/weapons/duke-mustang-357 | https://prospective-gg.com/gta-vi/weapons/screens/duke-mustang-357.webp
+weapons/6B992EEE.jpg | Hunting Knife | https://prospective-gg.com/gta-vi/database/weapons/hunting-knife | https://prospective-gg.com/gta-vi/weapons/screens/hunting-knife.webp
+weapons/6EE185AC.jpg | Mason & Keen Longshot | https://prospective-gg.com/gta-vi/database/weapons/mason-keen-longshot | https://prospective-gg.com/gta-vi/weapons/screens/mason-keen-longshot.webp
+weapons/77080F3E.jpg | Wortham W-14 | https://prospective-gg.com/gta-vi/database/weapons/wortham-w-14 | https://prospective-gg.com/gta-vi/weapons/screens/wortham-w-14.webp
+weapons/9B877501.jpg | Vom Feuer VF5 | https://prospective-gg.com/gta-vi/database/weapons/vom-feuer-vf5 | https://prospective-gg.com/gta-vi/weapons/screens/vom-feuer-vf5.webp
+weapons/9C7767FE.jpg | Arras Bullhead | https://prospective-gg.com/gta-vi/database/weapons/arras-bullhead | https://prospective-gg.com/gta-vi/weapons/screens/arras-bullhead.webp
+weapons/9FCAD864.jpg | Schlamm DRX | https://prospective-gg.com/gta-vi/database/weapons/schlamm-drx | https://prospective-gg.com/gta-vi/weapons/screens/schlamm-drx.webp
+weapons/A0F6D6A7.jpg | Scorpio Nipper .38 | https://prospective-gg.com/gta-vi/database/weapons/scorpio-nipper-38 | https://prospective-gg.com/gta-vi/weapons/screens/scorpio-nipper-38.webp
+weapons/A17B7528.jpg | Survival Knife | https://prospective-gg.com/gta-vi/database/weapons/survival-knife | https://prospective-gg.com/gta-vi/weapons/screens/survival-knife.webp
+weapons/A96D4140.jpg | Scorpio Akulus | https://prospective-gg.com/gta-vi/database/weapons/scorpio-akulus | https://prospective-gg.com/gta-vi/weapons/screens/scorpio-akulus.webp
+weapons/ACBF3E81.jpg | Hillinger M306 | https://prospective-gg.com/gta-vi/database/weapons/hillinger-m306 | https://prospective-gg.com/gta-vi/weapons/screens/hillinger-m306.webp
+weapons/B371B958.jpg | Vom Feuer VF-G1 | https://prospective-gg.com/gta-vi/database/weapons/vom-feuer-vf-g1 | https://prospective-gg.com/gta-vi/weapons/screens/vom-feuer-vf-g1.webp
+weapons/C4E9D4ED.jpg | Shrewsbury SMS-01 | https://prospective-gg.com/gta-vi/database/weapons/shrewsbury-sms-01 | https://prospective-gg.com/gta-vi/weapons/screens/shrewsbury-sms-01.webp
+weapons/CF339C0D.jpg | Hillinger M306 TMR | https://prospective-gg.com/gta-vi/database/weapons/hillinger-m306-tmr | https://prospective-gg.com/gta-vi/weapons/screens/hillinger-m306-tmr.webp
+weapons/DD26FA33.jpg | Mason & Keen Shortstraw | https://prospective-gg.com/gta-vi/database/weapons/mason-keen-shortstraw | https://prospective-gg.com/gta-vi/weapons/screens/mason-keen-shortstraw.webp
+weapons/EDDA1BF8.jpg | Vom Feuer VF5C | https://prospective-gg.com/gta-vi/database/weapons/vom-feuer-vf5c | https://prospective-gg.com/gta-vi/weapons/screens/vom-feuer-vf5c.webp
+weapons/F6A49C8C.jpg | Shrewsbury Hobo | https://prospective-gg.com/gta-vi/database/weapons/shrewsbury-hobo | https://prospective-gg.com/gta-vi/weapons/screens/shrewsbury-hobo.webp
+
+More GTABase weapon images, with verified naming differences.
+weapons/63701876.jpg | Duke 1922 | https://www.gtabase.com/weapons/gta-6/heavy-pistol | https://www.gtabase.com/images/gta-6/weapons/duke-1922.jpg
+weapons/817F229B.jpg | Zhang Wu Type 9 | https://www.gtabase.com/gta-6/weapons/type-9 | https://www.gtabase.com/images/gta-6/weapons/zhang-wu-type-9.jpg
+weapons/ED6E6008.jpg | Machete | https://www.gtabase.com/gta-6/weapons/heavy-duty-blade | https://www.gtabase.com/images/gta-6/weapons/machete.jpg
+
+Alternate game labels linked to the same weapon image.
+weapons/820C695B.jpg | Comshot 12 Shotgun | same base model as weapons/8A47693C.jpg
+weapons/79ED8F18.jpg | Duke 1922 Pistol | same base model as weapons/63701876.jpg
+weapons/54BE4720.jpg | Duke 556 Assault Rifle | same base model as weapons/298D4E30.jpg
+weapons/98FD64C0.jpg | Duke Mustang .357 Revolver | same base model as weapons/63900E61.jpg
+weapons/9A4E3D8B.jpg | FF-50 Sniper | same base model as weapons/F6F083A9.jpg
+weapons/BC1A27DB.jpg | GLR40 Launcher | same base model as weapons/7115D13A.jpg
+weapons/DA8C5BF2.jpg | Girardi AZ1200 Shotgun | same base model as weapons/2E40179C.jpg
+weapons/BA57F42A.jpg | Girardi ES18 Pistol | same base model as weapons/B46F4EFE.jpg
+weapons/7A06F871.jpg | Girardi ES9 Pistol | same base model as weapons/362C337E.jpg
+weapons/90617EE6.jpg | Girardi Super400 Shotgun | same base model as weapons/A4C51AAE.jpg
+weapons/57B99612.jpg | Gorse 425 Shotgun | same base model as weapons/73C0E6BD.jpg
+weapons/A4C79BDE.jpg | KVGA-12 Shotgun | same base model as weapons/62315124.jpg
+weapons/E1697765.jpg | KZ-59 Assault Rifle | same base model as weapons/5DD5E66D.jpg
+weapons/83E01A9B.jpg | Kalinga .50 Pistol | same base model as weapons/29EB8AE0.jpg
+weapons/A3A53E1C.jpg | Klose K17 MCD Pistol | same base model as weapons/58A6DAA2.jpg
+weapons/857A5CD9.jpg | Klose K17 Pistol | same base model as weapons/5875B5DC.jpg
+weapons/331E81BD.jpg | LMG 6 Machine Gun | same base model as weapons/F2FB85F4.jpg
+weapons/55230E04.jpg | Laird 350 Sniper | same base model as weapons/13A8DC79.jpg
+weapons/FE4F1686.jpg | M306 Rifle | same base model as weapons/ACBF3E81.jpg
+weapons/260E29A8.jpg | M306 TMR Rifle | same base model as weapons/CF339C0D.jpg
+weapons/A1A410AF.jpg | M350 LMG | same base model as weapons/D1882243.jpg
+weapons/0CFB4649.jpg | Moreland 850 Shotgun | same base model as weapons/F238661C.jpg
+weapons/BD7738E4.jpg | Nipper .38 Pistol | same base model as weapons/A0F6D6A7.jpg
+weapons/E8200B5D.jpg | PD-90 SMG | same base model as weapons/78F78BAD.jpg
+weapons/062A5E7F.jpg | SM-69 Sniper | same base model as weapons/3DB03763.jpg
+weapons/7B06C824.jpg | SMS-01 Sniper | same base model as weapons/C4E9D4ED.jpg
+weapons/457BFA09.jpg | Schlamm DW-9 SMG | same base model as weapons/42A2194A.jpg
+weapons/7DA48F3F.jpg | Type 9 SMG | same base model as weapons/817F229B.jpg
+weapons/AC7C117B.jpg | VF-G1 Assault Rifle | same base model as weapons/B371B958.jpg
+weapons/4BEF5D10.jpg | VF5 SMG | same base model as weapons/9B877501.jpg
+weapons/7074FFEF.jpg | VF5C SMG | same base model as weapons/EDDA1BF8.jpg
+weapons/243A8090.jpg | W-10 SMG | same base model as weapons/241C85A2.jpg
+weapons/7537DA1A.jpg | W-14 Rifle | same base model as weapons/77080F3E.jpg
+weapons/2B9F448B.jpg | W-22 Small Game Rifle | same base model as weapons/5694B416.jpg
